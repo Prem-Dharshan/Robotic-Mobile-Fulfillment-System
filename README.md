@@ -77,6 +77,10 @@ Contributions are welcome! To contribute to this project, please follow these st
 6. **Submit a Pull Request**
    - Go to the original repository and submit a pull request from your `dev` branch.
 
-## License
+<!-- licence:start -->
+## Licence
 
-This project is licensed under the [GNU GENERAL PUBLIC LICENSE](LICENSE).
+- **Authorship:** Written by Prem Dharshan D with L S Roshini.
+- **Licence:** [GPL-3.0-only](LICENSE). Copyright © 2024 Prem Dharshan D and contributors. “Prem Dharshan D™”, “DPD™” and “EWhizard™” are unregistered trademarks of Prem Dharshan D.
+- Details: [`NOTICE.md`](NOTICE.md)
+<!-- licence:end -->
